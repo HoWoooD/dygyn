@@ -1,0 +1,91 @@
+sport: "Общий зачет"
+events:
+  - "3х3"
+  - "тутум"
+  - "мас"
+  - "ох"
+  - "суруру"
+  - "хапсаҕай"
+  - "таас"
+rows:
+  - place: 1
+    name: "Борис Сдвижков"
+    bold: true
+    scores: [8, 7, 1, 2, 7, 4, 1]
+    total: 30
+    rank: 1
+  - place: 2
+    name: "Артем Дьяконов"
+    scores: [6, 4, 10, 1, 5, 2, 5]
+    total: 33
+    rank: 2
+  - place: 3
+    name: "Алексей Соколов"
+    scores: [5, 1, 11, 5, 1, 11, 6]
+    total: 40
+    rank: 3
+  - place: 4
+    name: "Яков Дмитриев"
+    scores: [1, 14, 4, 10, 6, 3, 4]
+    total: 42
+    rank: 4
+  - place: 5
+    name: "Тимофей Большаков"
+    scores: [10, 12, 2, 4, 3, 8, 7]
+    total: 46
+    rank: 5
+  - place: 6
+    name: "Алексей Уваровский"
+    scores: [3, 2, 16, 7, 9, 5, 9]
+    total: 51
+    rank: 6
+  - place: 7
+    name: "Вячеслав Дьяконов"
+    scores: [7, 3, 6, 16, 10, 1, 10]
+    total: 53
+    rank: 7
+  - place: 8
+    name: "Николай Матаннанов"
+    scores: [14, 8, 3, 8, 16, 6, 3]
+    total: 58
+    rank: 8
+  - place: 9
+    name: "Владимир Шологонов"
+    scores: [13, 9, 9, 11, 4, 9, 8]
+    total: 63
+    rank: 9
+  - place: 10
+    name: "Валентин Афанасьев"
+    scores: [4, 11, 12, 9, 2, 15, 15]
+    total: 68
+    rank: 10
+  - place: 11
+    name: "Айсен Ботуев"
+    scores: [11, 5, 15, 12, 14, 12, 2]
+    total: 71
+    rank: 11
+  - place: 12
+    name: "Алексей Созонов"
+    scores: [12, 6, 13, 3, 11, 13, 13]
+    total: 71
+    rank: 12
+  - place: 13
+    name: "Борис Строев"
+    scores: [2, 16, 8, 16, 15, 7, 11]
+    total: 75
+    rank: 13
+  - place: 14
+    name: "Александр Пшенников"
+    scores: [9, 10, 5, 13, 12, 16, 12]
+    total: 77
+    rank: 14
+  - place: 15
+    name: "Иван Степанов"
+    scores: [15, 13, 7, 16, 8, 10, 14]
+    total: 83
+    rank: 15
+  - place: 16
+    name: "Алексей Ефимов"
+    scores: [16, 15, 14, 6, 13, 14, 16]
+    total: 94
+    rank: 16

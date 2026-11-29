@@ -1,0 +1,71 @@
+sport: "Общий зачет"
+events:
+  - "3х3"
+  - "тутум"
+  - "мас"
+  - "ох"
+  - "суруру"
+  - "хапсаҕай"
+  - "таас"
+rows:
+  - place: 1
+    name: "Дьулустан Ноговицын"
+    bold: true
+    scores: [11, 9, 1, 2, 3, 2, 1]
+    total: 29
+    rank: 1
+  - place: 2
+    name: "Борис Сдвижков"
+    scores: [4, 7, 2, 6, 2, 9, 2]
+    total: 32
+    rank: 2
+  - place: 3
+    name: "Артем Дьяконов"
+    scores: [5, 1, 5, 3, 9, 1, 10]
+    total: 34
+    rank: 3
+  - place: 4
+    name: "Яков Дмитриев"
+    scores: [1, 12, 4, 12, 4, 3, 3]
+    total: 39
+    rank: 4
+  - place: 5
+    name: "Айсен Ботуев"
+    scores: [6, 3, 9, 1, 11, 6, 4]
+    total: 40
+    rank: 5
+  - place: 6
+    name: "Павел Друзьянов"
+    scores: [10, 5, 3, 5, 6, 7, 5]
+    total: 41
+    rank: 6
+  - place: 7
+    name: "Николай Обоев"
+    scores: [2, 6, 10, 7, 5, 4, 12]
+    total: 46
+    rank: 7
+  - place: 8
+    name: "Алексей Созонов"
+    scores: [9, 11, 8, 4, 1, 11, 8]
+    total: 52
+    rank: 8
+  - place: 9
+    name: "Алексей Уваровский"
+    scores: [3, 4, 11, 12, 10, 8, 9]
+    total: 57
+    rank: 9
+  - place: 10
+    name: "Владимир Шологонов"
+    scores: [12, 8, 7, 12, 7, 5, 7]
+    total: 58
+    rank: 10
+  - place: 11
+    name: "Тимофей Большаков"
+    scores: [8, 10, 6, 8, 12, 10, 6]
+    total: 60
+    rank: 11
+  - place: 12
+    name: "Алексей Соколов"
+    scores: [7, 2, 12, 12, 8, 12, 11]
+    total: 64
+    rank: 12

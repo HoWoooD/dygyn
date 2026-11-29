@@ -1,0 +1,71 @@
+sport: "Общий зачет"
+events:
+  - "3х3"
+  - "тутум"
+  - "мас"
+  - "ох"
+  - "суруру"
+  - "хапсаҕай"
+  - "таас"
+rows:
+  - place: 1
+    name: "Алексей Уваровский"
+    bold: true
+    scores: [1, 2, 7, 4, 4, 4, 4]
+    total: 26
+    rank: 1
+  - place: 2
+    name: "Николай Матаннанов"
+    scores: [4, 5, 2, 7, 5, 5, 2]
+    total: 30
+    rank: 2
+  - place: 3
+    name: "Дьулустан Ноговицын"
+    scores: [7, 7, 1, 1, 7, 9, 1]
+    total: 33
+    rank: 3
+  - place: 4
+    name: "Вячеслав Дьяконов"
+    scores: [9, 1, 5, 9, 6, 1, 7]
+    total: 38
+    rank: 4
+  - place: 5
+    name: "Айсен Ботуев"
+    scores: [2, 4, 4, 5, 12, 7, 11]
+    total: 45
+    rank: 5
+  - place: 6
+    name: "Артем Варданян"
+    scores: [6, 6, 8, 3, 11, 3, 8]
+    total: 45
+    rank: 6
+  - place: 7
+    name: "Тимофей Большаков"
+    scores: [5, 9, 9, 2, 1, 12, 12]
+    total: 50
+    rank: 7
+  - place: 8
+    name: "Петр Прудецкай"
+    scores: [8, 11, 11, 10, 3, 6, 5]
+    total: 54
+    rank: 8
+  - place: 9
+    name: "Владимир Шологонов"
+    scores: [12, 3, 10, 11, 2, 8, 9]
+    total: 55
+    rank: 9
+  - place: 10
+    name: "Давыд Колесов"
+    scores: [10, 12, 12, 6, 10, 2, 3]
+    total: 55
+    rank: 10
+  - place: 11
+    name: "Борис Сдвижков"
+    scores: [11, 8, 3, 8, 9, 11, 6]
+    total: 56
+    rank: 11
+  - place: 12
+    name: "Николай Обоев"
+    scores: [3, 10, 6, 12, 8, 10, 10]
+    total: 59
+    rank: 12

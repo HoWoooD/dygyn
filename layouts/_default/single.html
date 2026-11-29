@@ -1,0 +1,56 @@
+{{ define "main" }}
+{{ $defaultPhoto := "/images/default-avatar.png" }}
+{{ $page := . }}
+<article class="season-page">
+  <header class="season-page-header">
+    <a href="{{ "/" | relURL }}" class="season-back-link">← Все годы</a>
+    <h1>{{ $page.Title }}</h1>
+  </header>
+
+  <div class="season-page-content">
+    <section class="winner-section">
+      <div class="winner-card-large">
+        {{ $photo := $page.Params.photo }}
+        {{ if not $photo }}{{ $photo = $defaultPhoto }}{{ end }}
+        <div class="winner-photo-large">
+          <img src="{{ $photo }}" alt="{{ $page.Params.winner }}" loading="lazy" onerror="this.src='/images/default-avatar.png'">
+          <div class="winner-badge-large">🏆</div>
+        </div>
+        <div class="winner-info-large">
+          <div class="winner-year">{{ $page.Title }}</div>
+          <h2 class="winner-name">{{ $page.Params.winner }}</h2>
+          {{ with $page.Params.prize }}
+          <div class="winner-prize">{{ . }}</div>
+          {{ end }}
+          {{ with $page.Params.points }}
+          <div class="winner-points">{{ . }} очко</div>
+          {{ end }}
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section">
+      <h3 class="info-title">Информация о соревновании</h3>
+      <div class="info-grid">
+        {{ with $page.Params.participants }}
+        <div class="info-item">
+          <span class="info-label">Участников</span>
+          <span class="info-value">{{ . }}</span>
+        </div>
+        {{ end }}
+        {{ with $page.Params.points }}
+        <div class="info-item">
+          <span class="info-label">Очков у победителя</span>
+          <span class="info-value">{{ . }}</span>
+        </div>
+        {{ end }}
+      </div>
+
+    </section>
+
+    <section class="results-section">
+      {{ $page.Content }}
+    </section>
+  </div>
+</article>
+{{ end }}

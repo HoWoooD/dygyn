@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{ $page := . }}
+<div class="season-container">
+  <header class="season-header">
+    <h1>Игры Дыгына</h1>
+    <p class="season-subtitle">Результаты соревнований по годам</p>
+  </header>
+
+  <div class="season-grid">
+    {{ $defaultPhoto := "/images/default-avatar.png" }}
+{{ $pages := where .Site.RegularPages "Section" "posts" }}
+    {{ $pages := sort $pages "Date" "desc" }}
+    {{ range $pages }}
+    <a href="{{ .Permalink }}" class="season-card">
+      <div class="season-card-badge">
+        {{ .Title }}
+      </div>
+      {{ $photo := .Params.photo }}
+      {{ if not $photo }}{{ $photo = $defaultPhoto }}{{ end }}
+      <div class="season-card-photo">
+        <img src="{{ $photo }}" alt="{{ .Params.winner }}" loading="lazy" onerror="this.src='/images/default-avatar.png'">
+      </div>
+      <div class="season-card-info">
+        <h3 class="season-card-winner">{{ .Params.winner }}</h3>
+        <div class="season-card-prize">{{ .Params.prize }}</div>
+        <div class="season-card-stats">
+          <span class="stat">
+            <span class="stat-label">Участников</span>
+            <span class="stat-value">{{ .Params.participants }}</span>
+          </span>
+          <span class="stat">
+            <span class="stat-label">Очков</span>
+            <span class="stat-value">{{ .Params.points }}</span>
+          </span>
+        </div>
+      </div>
+      <span class="season-card-arrow">→</span>
+    </a>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

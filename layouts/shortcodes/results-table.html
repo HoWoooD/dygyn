@@ -1,0 +1,47 @@
+{{- $year := .Get "year" -}}
+{{- $sport := .Get "sport" -}}
+{{- $data := index .Site.Data.results $year -}}
+
+{{- if not $data -}}
+<p>Данные для года {{ $year }} не найдены.</p>
+{{- return -}}
+{{- end -}}
+
+{{- if $sport -}}
+<h3 class="ranking-title">{{ $sport }}</h3>
+{{- end -}}
+
+<div class="ranking-table-wrapper">
+<table class="ranking-table">
+  <thead>
+    <tr>
+      <th>№</th>
+      <th>Участник</th>
+      {{- range $data.events }}
+      <th>{{ . }}</th>
+      {{- end }}
+      <th>очко</th>
+      {{- if (index $data.rows 0).rank -}}
+      <th>Место</th>
+      {{- end -}}
+    </tr>
+  </thead>
+  <tbody>
+    {{- range $data.rows }}
+    <tr {{ if .bold }}class="winner-row"{{ end }}>
+      <td class="place-cell">{{ .place }}</td>
+      <td {{ if .bold }}class="winner-name-cell"{{ end }}>
+        {{- if .bold -}}<strong>{{ .name }}</strong>{{- else -}}{{ .name }}{{- end -}}
+      </td>
+      {{- range .scores }}
+      <td>{{ . }}</td>
+      {{- end }}
+      <td class="total-cell">{{ .total }}</td>
+      {{- if .rank -}}
+      <td class="rank-cell">{{ .rank }}</td>
+      {{- end -}}
+    </tr>
+    {{- end }}
+  </tbody>
+</table>
+</div>

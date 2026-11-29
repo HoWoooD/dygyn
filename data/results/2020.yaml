@@ -1,0 +1,71 @@
+sport: "Общий зачет"
+events:
+  - "3х3"
+  - "тутум"
+  - "мас"
+  - "ох"
+  - "суруру"
+  - "хапсаҕай"
+  - "таас"
+rows:
+  - place: 1
+    name: "Леонид Филиппов"
+    bold: true
+    scores: [4, 2, 11, 1, 1, 3, 9]
+    total: 22
+    rank: 1
+  - place: 2
+    name: "Артем Варданян"
+    scores: [7, 3, 6, 5, 3, 5, 4]
+    total: 29
+    rank: 2
+  - place: 3
+    name: "Егор Филиппов"
+    scores: [1, 8, 3, 6, 5, 9, 2]
+    total: 32
+    rank: 3
+  - place: 4
+    name: "Владимир Федоров"
+    scores: [9, 10, 2, 7, 7, 1, 3]
+    total: 36
+    rank: 4
+  - place: 5
+    name: "Иннокентий Колесов"
+    scores: [12, 5, 9, 2, 2, 7, 6]
+    total: 38
+    rank: 5
+  - place: 6
+    name: "Алексей Уваровский"
+    scores: [2, 1, 12, 12, 9, 2, 10]
+    total: 39
+    rank: 6
+  - place: 7
+    name: "Николай Матаннанов"
+    scores: [3, 9, 4, 9, 8, 6, 5]
+    total: 39
+    rank: 7
+  - place: 8
+    name: "Дьулустан Ноговицын"
+    scores: [11, 7, 1, 8, 10, 4, 1]
+    total: 41
+    rank: 8
+  - place: 9
+    name: "Алексей Протодьяконов"
+    scores: [6, 11, 7, 4, 4, 12, 8]
+    total: 44
+    rank: 9
+  - place: 10
+    name: "Павел Друзьянов"
+    scores: [10, 6, 5, 3, 12, 11, 7]
+    total: 47
+    rank: 10
+  - place: 11
+    name: "Никита Новгородов"
+    scores: [5, 4, 12, 10, 6, 10, 11]
+    total: 47
+    rank: 11
+  - place: 12
+    name: "Егор Свинобоев"
+    scores: [8, 12, 10, 11, 11, 8, 12]
+    total: 60
+    rank: 12
